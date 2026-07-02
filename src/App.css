@@ -1,0 +1,280 @@
+#root {
+  width: 100%;
+}
+
+/* ---------- Header ---------- */
+
+.header {
+  background: white;
+  padding: 30px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+
+  position: sticky;
+  top: 0;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+.header h1 {
+  font-family: "Instrument Serif", serif;
+  font-size: 2.8rem;
+  color: #D98C9A;
+}
+
+.header h2 {
+  font-weight: normal;
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+.header-text h2 {
+  color: #666;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav a:hover {
+  color: #D98C9A;
+}
+
+/* ---------- About ---------- */
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+.headshot {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 8px 25px rgba(0,0,0,.12);
+}
+
+.about-content {
+  max-width: 650px;
+}
+
+.about-content h2 {
+  font-family: "Instrument Serif", serif;
+  font-size: 2.4rem;
+  color: #D98C9A;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  margin-bottom: 20px;
+  font-size: 1.15rem;
+}
+
+.about-content button {
+  background: #D98C9A;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: .3s;
+}
+
+.about-content button:hover {
+  transform: translateY(-2px);
+  opacity: .9;
+}
+
+@media (max-width: 768px) {
+
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .headshot {
+    width: 220px;
+    height: 220px;
+  }
+
+}
+
+/* ---------- Projects ---------- */
+
+#projects {
+  padding: 80px 10%;
+}
+
+#projects h2 {
+  font-family: "Instrument Serif", serif;
+  font-size: 2.4rem;
+  color: #D98C9A;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 35px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.project-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.project-card h3 {
+  font-family: "Instrument Serif", serif;
+  color: #D98C9A;
+  font-size: 1.6rem;
+  margin: 18px 18px 10px;
+}
+
+.project-card p {
+  margin: 0 18px 15px;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 18px 18px;
+}
+
+.tech-badge {
+  background: #f6d9df;
+  color: #8b5e67;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.project-card a {
+  display: block;
+  width: fit-content;
+  margin: 0 auto 20px;
+  background: #D98C9A;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 999px;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.project-card a:hover {
+  opacity: 0.9;
+}
+
+/* ---------- Skills ---------- */
+
+#skills {
+  text-align: center;
+}
+
+#skills h2 {
+  font-family: "Instrument Serif", serif;
+  font-size: 2.4rem;
+  color: #D98C9A;
+  margin-bottom: 40px;
+}
+
+.skills-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  list-style: none;
+}
+
+.skills-list li {
+  background: #D98C9A;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-size: 1.1rem;
+}
+
+/* ---------- Experience ---------- */
+
+#experience h2 {
+  font-family: "Instrument Serif", serif;
+  font-size: 2.4rem;
+  color: #D98C9A;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.experience-item {
+  background: white;
+  max-width: 900px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+.experience-item h3 {
+  margin-bottom: 20px;
+}
+
+.experience-item ul {
+  margin-top: 20px;
+  padding-left: 20px;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+  background: white;
+  text-align: center;
+  padding: 50px 20px;
+  margin-top: 80px;
+}
+
+footer h3 {
+  font-family: "Instrument Serif", serif;
+  color: #D98C9A;
+  margin-bottom: 20px;
+}
+
+footer p {
+  margin: 12px 0;
+}
+
+footer a {
+  color: #D98C9A;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
